@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-20T19:55:34.098Z",
+  "generatedAt": "2026-12-20T23:10:16.350Z",
   "date": "20.12.2026",
   "stations": {
     "BATAJNICA": {
       "departures": [],
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     },
     "BEOGRAD CENTAR": {
       "departures": [],
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     },
     "NOVI BEOGRAD": {
       "departures": [],
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     },
     "ZEMUN": {
       "departures": [],
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     },
     "BEOGRAD DUNAV": {
       "departures": [],
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     },
     "PANČEVO VOJLOVICA": {
       "departures": [],
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     },
     "OVCA": {
       "departures": [],
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     },
     "RESNIK": {
       "departures": [],
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     },
     "RAKOVICA": {
       "departures": [],
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     },
     "BEOGRAD PROKOP": {
       "departures": [],
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     }
   }
 }
